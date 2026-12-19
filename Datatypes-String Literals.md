@@ -18,3 +18,5 @@ print(men_stepped_on_the_moon)
 
 
 ## Result
+Thus, a Python program to read a string from the user and then print it.
+
