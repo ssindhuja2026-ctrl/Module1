@@ -29,3 +29,4 @@ print("d:", d)
 <img width="682" height="122" alt="image" src="https://github.com/user-attachments/assets/6194b2ec-c3a3-4d0b-8303-d5893bc1866d" />
 
 ## Result
+Thus, a Python program that evaluates and prints the results of boolean and arithmetic expressions involving True and False.
